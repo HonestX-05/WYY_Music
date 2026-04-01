@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>Resources/close.png</file>
+        <file>Resources/simplification.png</file>
+        <file>Resources/user.png</file>
+        <file>Resources/pull_down.png</file>
+        <file>Resources/messageCenter.png</file>
+        <file>Resources/setting.png</file>
+        <file>Resources/skin.png</file>
+        <file>Resources/recode.png</file>
+        <file>Resources/search.png</file>
+    </qresource>
+</RCC>
