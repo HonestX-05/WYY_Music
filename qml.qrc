@@ -7,5 +7,7 @@
         <file>Src/commonUi/ZYYWindow.qml</file>
         <file>Src/rightPage/title/MaxAndMin.qml</file>
         <file>Src/rightPage/title/UserCommonSetting.qml</file>
+        <file>Src/rightPage/title/SearchComponent.qml</file>
+        <file>Src/commonUi/SearchBox.qml</file>
     </qresource>
 </RCC>

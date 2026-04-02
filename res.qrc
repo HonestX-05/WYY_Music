@@ -9,5 +9,6 @@
         <file>Resources/skin.png</file>
         <file>Resources/recode.png</file>
         <file>Resources/search.png</file>
+        <file>Resources/trashBucket.png</file>
     </qresource>
 </RCC>
